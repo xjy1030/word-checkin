@@ -1,50 +1,50 @@
-abandon 放弃，抛弃
-abnormal 反常的，变态的
-abolish 废除，取消
-abrupt 突然的，意外的
-absurd 荒谬的，可笑的
-abundant 丰富的，充裕的
-accelerate 加速，促进
-accessible 易接近的，可进入的
-accommodate 容纳，提供住宿
-accompany 陪伴，伴随
-accomplish 完成，实现
-accumulate 积累，积聚
-accurate 准确的，精确的
-acknowledge 承认，致谢
-acquire 取得，获得
-activate 激活，使活动
-acute 敏锐的，急性的
-adapt 适应，改编
-adequate 充足的，适当的
-adhere 粘附，坚持
-adjacent 邻近的，毗连的
-adjust 调整，使适应
-administer 管理，执行
-admire 钦佩，赞赏
-adolescent 青少年的，青春期的
-adopt 采用，收养
-adverse 不利的，有害的
-advocate 提倡，拥护
-aesthetic 美学的，审美的
-affluent 富裕的，丰富的
-aggravate 加重，恶化
-aggressive 侵略的，好斗的
-agile 敏捷的，灵活的
-agony 极度痛苦
-alert 警觉的，警惕的
-alien 外国的，相异的
-allege 断言，宣称
-alleviate 减轻，缓和
-allocate 分配，分派
-allowable 允许的，可承认的
-allowance 津贴，补助
-alter 改变，变更
-alternate 交替的，轮流的
-amateur 业余爱好者
-ambiguous 模棱两可的
-ambitious 有雄心的，有抱负的
-amend 修改，修订
-ample 充足的，宽敞的
-amplify 放大，增强
-analogous 类似的，相似的
+abandon v. 放弃，抛弃
+abnormal adj. 反常的，变态的
+abolish v. 废除，取消
+abrupt adj. 突然的，意外的
+absurd adj. 荒谬的，可笑的
+abundant adj. 丰富的，充裕的
+accelerate v. 加速，促进
+accessible adj. 易接近的，可进入的
+accommodate v. 容纳，提供住宿
+accompany v. 陪伴，伴随
+accomplish v. 完成，实现
+accumulate v. 积累，积聚
+accurate adj. 准确的，精确的
+acknowledge v. 承认，致谢
+acquire v. 取得，获得
+activate v. 激活，使活动
+acute adj. 敏锐的，急性的
+adapt v. 适应，改编
+adequate adj. 充足的，适当的
+adhere v. 粘附，坚持
+adjacent adj. 邻近的，毗连的
+adjust v. 调整，使适应
+administer v. 管理，执行
+admire v. 钦佩，赞赏
+adolescent adj. 青少年的，青春期的
+adopt v. 采用，收养
+adverse adj. 不利的，有害的
+advocate v. 提倡，拥护
+aesthetic adj. 美学的，审美的
+affluent adj. 富裕的，丰富的
+aggravate v. 加重，恶化
+aggressive adj. 侵略的，好斗的
+agile adj. 敏捷的，灵活的
+agony n. 极度痛苦
+alert adj. 警觉的，警惕的
+alien adj. 外国的，相异的
+allege v. 断言，宣称
+alleviate v. 减轻，缓和
+allocate v. 分配，分派
+allowable adj. 允许的，可承认的
+allowance n. 津贴，补助
+alter v. 改变，变更
+alternate v. 交替的，轮流的
+amateur n. 业余爱好者
+ambiguous adj. 模棱两可的
+ambitious adj. 有雄心的，有抱负的
+amend v. 修改，修订
+ample adj. 充足的，宽敞的
+amplify v. 放大，增强
+analogous adj. 类似的，相似的
